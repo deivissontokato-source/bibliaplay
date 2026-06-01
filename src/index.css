@@ -83,6 +83,13 @@ body {
   scroll-behavior: smooth;
 }
 
+@media (max-width: 480px) {
+  .content-area {
+    padding: 12px 12px; /* Margens inteligentes laterais de 12px para celulares */
+    padding-bottom: 74px;
+  }
+}
+
 /* Scrollbar Bonita */
 .content-area::-webkit-scrollbar {
   width: 6px;

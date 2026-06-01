@@ -43,17 +43,17 @@ interface BlocksGameProps {
   onBack: () => void;
 }
 
-// 1. MONUMENTOS DO ESTILO BÍBLICO
+// 1. MONUMENTOS DO ESTILO BÍBLICO (Coordenadas recalibradas para Canvas de 310px)
 const bibleMonuments: Monument[] = [
   {
     id: 'noah_ark',
     name: 'A Arca de Noé 🚢',
     fact: 'Deus ensinou a Noé as medidas certas para fazer uma arca gigante de madeira, protegendo todos os animais do mundo com muito carinho e amor! 🦒🕊️',
     pieces: [
-      { id: 'hull', type: 'rectangle', color: '#8B5A2B', width: 180, height: 40, targetX: 80, targetY: 160, label: 'Casco da Arca' },
-      { id: 'cabin', type: 'square', color: '#CD853F', width: 70, height: 70, targetX: 135, targetY: 90, label: 'Cabine Central' },
-      { id: 'roof', type: 'triangle', color: '#D2691E', width: 90, height: 40, targetX: 125, targetY: 50, label: 'Telhado' },
-      { id: 'ramp', type: 'rectangle', color: '#A0522D', width: 70, height: 18, targetX: 235, targetY: 182, label: 'Rampa de Acesso' }
+      { id: 'hull', type: 'rectangle', color: '#8B5A2B', width: 160, height: 36, targetX: 75, targetY: 140, label: 'Casco da Arca' },
+      { id: 'cabin', type: 'square', color: '#CD853F', width: 60, height: 60, targetX: 125, targetY: 80, label: 'Cabine Central' },
+      { id: 'roof', type: 'triangle', color: '#D2691E', width: 80, height: 36, targetX: 115, targetY: 44, label: 'Telhado' },
+      { id: 'ramp', type: 'rectangle', color: '#A0522D', width: 60, height: 16, targetX: 220, targetY: 160, label: 'Rampa de Acesso' }
     ]
   },
   {
@@ -61,26 +61,26 @@ const bibleMonuments: Monument[] = [
     name: 'O Templo de Salomão 👑',
     fact: 'O rei Salomão, o homem mais sábio que já viveu, reuniu os melhores construtores e ergueu um templo lindo de pedras preciosas com colunas e acabamentos em ouro brilhante! ✨🔑',
     pieces: [
-      { id: 'foundation', type: 'rectangle', color: '#AEAFA7', width: 220, height: 28, targetX: 60, targetY: 220, label: 'Escadaria da Base' },
-      { id: 'pillar_j', type: 'pillar', color: '#E5B842', width: 26, height: 110, targetX: 85, targetY: 110, label: 'Pilar Jaquim (Ouro)' },
-      { id: 'pillar_b', type: 'pillar', color: '#E5B842', width: 26, height: 110, targetX: 229, targetY: 110, label: 'Pilar Boaz (Ouro)' },
-      { id: 'roof_beam', type: 'rectangle', color: '#888981', width: 190, height: 28, targetX: 75, targetY: 82, label: 'Teto de Pedra' },
-      { id: 'dome', type: 'triangle', color: '#C69824', width: 140, height: 45, targetX: 100, targetY: 37, label: 'Cúpula Dourada' }
+      { id: 'foundation', type: 'rectangle', color: '#AEAFA7', width: 200, height: 24, targetX: 55, targetY: 195, label: 'Escadaria da Base' },
+      { id: 'pillar_j', type: 'pillar', color: '#E5B842', width: 24, height: 95, targetX: 75, targetY: 100, label: 'Pilar Jaquim (Ouro)' },
+      { id: 'pillar_b', type: 'pillar', color: '#E5B842', width: 24, height: 95, targetX: 211, targetY: 100, label: 'Pilar Boaz (Ouro)' },
+      { id: 'roof_beam', type: 'rectangle', color: '#888981', width: 170, height: 24, targetX: 70, targetY: 76, label: 'Teto de Pedra' },
+      { id: 'dome', type: 'triangle', color: '#C69824', width: 120, height: 40, targetX: 95, targetY: 36, label: 'Cúpula Dourada' }
     ]
   }
 ];
 
-// 2. MONUMENTOS DO ESTILO PEDAGÓGICO
+// 2. MONUMENTOS DO ESTILO PEDAGÓGICO (Coordenadas recalibradas para Canvas de 310px)
 const pedagogicMonuments: Monument[] = [
   {
     id: 'toy_house',
     name: 'A Casinha Fofa 🏡',
     fact: 'Todas as casinhas precisam de uma base quadrada muito forte para nos proteger do vento e da chuva! As formas geométricas ajudam a arquitetura a manter tudo em pé e seguro! 🏠🌪️',
     pieces: [
-      { id: 'wall', type: 'square', color: '#F4D03F', width: 110, height: 110, targetX: 115, targetY: 120, label: 'Paredes da Casa' },
-      { id: 'roof', type: 'triangle', color: '#E74C3C', width: 150, height: 60, targetX: 95, targetY: 60, label: 'Telhado Protetor' },
-      { id: 'door', type: 'rectangle', color: '#3498DB', width: 38, height: 68, targetX: 151, targetY: 162, label: 'Porta de Entrada' },
-      { id: 'chimney', type: 'rectangle', color: '#7F8C8D', width: 24, height: 45, targetX: 205, targetY: 60, label: 'Chaminé Pequena' }
+      { id: 'wall', type: 'square', color: '#F4D03F', width: 95, height: 95, targetX: 105, targetY: 110, label: 'Paredes da Casa' },
+      { id: 'roof', type: 'triangle', color: '#E74C3C', width: 130, height: 50, targetX: 88, targetY: 60, label: 'Telhado Protetor' },
+      { id: 'door', type: 'rectangle', color: '#3498DB', width: 32, height: 58, targetX: 137, targetY: 147, label: 'Porta de Entrada' },
+      { id: 'chimney', type: 'rectangle', color: '#7F8C8D', width: 20, height: 38, targetX: 185, targetY: 60, label: 'Chaminé Pequena' }
     ]
   },
   {
@@ -88,26 +88,26 @@ const pedagogicMonuments: Monument[] = [
     name: 'Castelo de Areia 🏰',
     fact: 'Ao molhar a areia da praia com água, formamos pontes de água microscópicas! Elas servem como uma cola mágica que nos permite empilhar blocos e fazer castelos incríveis! 🏖️🦀',
     pieces: [
-      { id: 'wall_c', type: 'rectangle', color: '#E5C158', width: 120, height: 50, targetX: 110, targetY: 170, label: 'Muro Central' },
-      { id: 'tower_l', type: 'pillar', color: '#D9B341', width: 36, height: 100, targetX: 74, targetY: 120, label: 'Torre Esquerda' },
-      { id: 'tower_r', type: 'pillar', color: '#D9B341', width: 36, height: 100, targetX: 230, targetY: 120, label: 'Torre Direita' },
-      { id: 'cone_l', type: 'triangle', color: '#9B59B6', width: 46, height: 36, targetX: 69, targetY: 84, label: 'Cúpula Esquerda' },
-      { id: 'cone_r', type: 'triangle', color: '#9B59B6', width: 46, height: 36, targetX: 225, targetY: 84, label: 'Cúpula Direita' },
-      { id: 'flag', type: 'triangle', color: '#E74C3C', width: 22, height: 18, targetX: 159, targetY: 152, label: 'Bandeira' }
+      { id: 'wall_c', type: 'rectangle', color: '#E5C158', width: 100, height: 45, targetX: 105, targetY: 155, label: 'Muro Central' },
+      { id: 'tower_l', type: 'pillar', color: '#D9B341', width: 32, height: 90, targetX: 73, targetY: 110, label: 'Torre Esquerda' },
+      { id: 'tower_r', type: 'pillar', color: '#D9B341', width: 32, height: 90, targetX: 205, targetY: 110, label: 'Torre Direita' },
+      { id: 'cone_l', type: 'triangle', color: '#9B59B6', width: 40, height: 32, targetX: 69, targetY: 78, label: 'Cúpula Esquerda' },
+      { id: 'cone_r', type: 'triangle', color: '#9B59B6', width: 40, height: 32, targetX: 201, targetY: 78, label: 'Cúpula Direita' },
+      { id: 'flag', type: 'triangle', color: '#E74C3C', width: 18, height: 15, targetX: 146, targetY: 139, label: 'Bandeira' }
     ]
   }
 ];
 
-// 3. DESAFIOS DO MODO CONHECER NÚMEROS (Focado em Formar os Números)
+// 3. DESAFIOS DO MODO CONHECER NÚMEROS (Coordenadas recalibradas para Canvas de 310px)
 const numbersMonuments: Monument[] = [
   {
     id: 'number_one',
     name: 'Construir o Número 1 🌟',
     fact: 'Sensacional! Você montou a estrutura do Número 1! Sabia que só existe uma única Lua brilhando bem bonito no céu durante toda a noite para nos iluminar? 🌕💤',
     pieces: [
-      { id: 'base', type: 'rectangle', color: '#95A5A6', width: 80, height: 18, targetX: 130, targetY: 220, label: 'Plataforma Base' },
-      { id: 'stem', type: 'pillar', color: '#3498DB', width: 26, height: 135, targetX: 157, targetY: 85, label: 'Haste Vertical do 1' },
-      { id: 'beak', type: 'triangle', color: '#2980B9', width: 50, height: 40, targetX: 124, targetY: 85, label: 'Bico Diagonal do 1' }
+      { id: 'base', type: 'rectangle', color: '#95A5A6', width: 70, height: 16, targetX: 120, targetY: 195, label: 'Plataforma Base' },
+      { id: 'stem', type: 'pillar', color: '#3498DB', width: 24, height: 120, targetX: 143, targetY: 75, label: 'Haste Vertical do 1' },
+      { id: 'beak', type: 'triangle', color: '#2980B9', width: 44, height: 35, targetX: 113, targetY: 75, label: 'Bico Diagonal do 1' }
     ]
   },
   {
@@ -115,9 +115,9 @@ const numbersMonuments: Monument[] = [
     name: 'Construir o Número 2 👁️',
     fact: 'Incrível! Você concluiu a física do Número 2! Papai do Céu nos deu exatamente 2 olhos para enxergar as cores da natureza, 2 ouvidos para escutar músicas fofas e 2 mãos para abraçar! 🫂🌸',
     pieces: [
-      { id: 'base_2', type: 'rectangle', color: '#27AE60', width: 120, height: 22, targetX: 110, targetY: 210, label: 'Base de Apoio' },
-      { id: 'slope', type: 'pillar', color: '#2ECC71', width: 26, height: 95, targetX: 152, targetY: 116, label: 'Haste Inclinada' },
-      { id: 'arch_top', type: 'arch', color: '#E74C3C', width: 85, height: 45, targetX: 110, targetY: 71, label: 'Curva Superior' }
+      { id: 'base_2', type: 'rectangle', color: '#27AE60', width: 100, height: 20, targetX: 105, targetY: 190, label: 'Base de Apoio' },
+      { id: 'slope', type: 'pillar', color: '#2ECC71', width: 24, height: 85, targetX: 143, targetY: 105, label: 'Haste Inclinada' },
+      { id: 'arch_top', type: 'arch', color: '#E74C3C', width: 76, height: 40, targetX: 105, targetY: 65, label: 'Curva Superior' }
     ]
   }
 ];
@@ -239,20 +239,20 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
     setBestScore(savedScore ? parseInt(savedScore, 10) : null);
   }, [mode, currentMonumentIdx]);
 
-  // Inicializa posições e status das peças na bandeja
+  // Inicializa posições e status das peças na bandeja (Com Canvas de 310px de largura)
   const initializeMonument = () => {
     const monument = activeMonuments[currentMonumentIdx];
     const numPieces = monument.pieces.length;
     
-    // Distribui horizontalmente na bandeja inferior (x de 10 a 330, y a partir de 290)
-    const trayWidth = 340;
+    // Distribui horizontalmente na bandeja inferior (x de 10 a 300, y a partir de 240)
+    const trayWidth = 310;
     const spacing = trayWidth / (numPieces + 1);
 
     const initialStates = monument.pieces.map((piece, idx) => {
       // Ajusta posição centralizada de acordo com o tamanho horizontal da peça
       const startX = spacing * (idx + 1) - piece.width / 2;
-      // Posiciona verticalmente na bandeja na base
-      const startY = 275 + (85 - piece.height) / 2;
+      // Posiciona verticalmente na bandeja na base (Bandeja ocupa de 240px a 340px)
+      const startY = 242 + (94 - piece.height) / 2;
 
       return {
         id: piece.id,
@@ -313,7 +313,7 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
         Math.pow(pieceState.y - pieceConfig.targetY, 2)
       );
 
-      const snapTolerance = 32; // 32 pixels de tolerância física para crianças
+      const snapTolerance = 30; // 30 pixels de tolerância física para crianças
 
       if (dist <= snapTolerance) {
         // Encaixe Perfeito (Magnético / Snap)!
@@ -513,13 +513,13 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
         💡 **Arraste as peças coloridas** de baixo e encaixe-as na silhueta cinza!
       </p>
 
-      {/* Quadro de Construção (Canvas 3D / Silhueta) */}
+      {/* Quadro de Construção (Canvas Compacto e Responsivo para Celular) */}
       <div 
         className="blocks-canvas"
         style={{
-          width: '340px',
-          height: '380px',
-          backgroundColor: '#E8F1F5', // Azulzinho de céu cartoon
+          width: '310px',
+          height: '350px',
+          backgroundColor: '#E8F1F5', // Sky Blue cartoon
           border: '4px solid var(--color-sand)',
           borderRadius: '28px',
           margin: '0 auto 16px auto',
@@ -561,7 +561,6 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
           const state = piecesState.find(p => p.id === piece.id);
           const isPlaced = state ? state.isPlaced : false;
 
-          // Se a peça já está encaixada, não desenha a silhueta por baixo para otimização
           if (isPlaced) return null;
 
           return (
@@ -581,11 +580,11 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
           );
         })}
 
-        {/* Divisória da bandeja inferior */}
+        {/* Divisória da bandeja inferior (Bandeja ocupa os 120px de baixo) */}
         <div 
           style={{
             position: 'absolute',
-            top: '260px',
+            top: '230px',
             left: 0,
             right: 0,
             height: '4px',
@@ -597,7 +596,7 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
         <div 
           style={{
             position: 'absolute',
-            top: '264px',
+            top: '234px',
             left: 0,
             right: 0,
             bottom: 0,
@@ -608,7 +607,7 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
             justifyContent: 'center'
           }}
         >
-          <span style={{ fontSize: '0.68rem', fontWeight: 700, color: 'var(--color-text-light)', textTransform: 'uppercase', position: 'absolute', top: '5px' }}>
+          <span style={{ fontSize: '0.65rem', fontWeight: 700, color: 'var(--color-text-light)', textTransform: 'uppercase', position: 'absolute', top: '4px' }}>
             📥 Bandeja de Blocos
           </span>
         </div>
@@ -637,13 +636,13 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
                 height: `${piece.height}px`,
                 cursor: state.isPlaced ? 'default' : isDraggingThis ? 'grabbing' : 'grab',
                 zIndex: isDraggingThis ? 10 : state.isPlaced ? 3 : 5,
-                // Adiciona transição suave apenas quando NÃO está arrastando (para retornar à bandeja)
-                transition: isDraggingThis ? 'none' : 'all 0.28s cubic-bezier(0.175, 0.885, 0.32, 1.15)',
+                // Transição suave apenas fora de drag (retorno magnético ou à bandeja)
+                transition: isDraggingThis ? 'none' : 'all 0.26s cubic-bezier(0.175, 0.885, 0.32, 1.15)',
                 filter: state.isPlaced 
-                  ? 'drop-shadow(0 2px 4px rgba(0,0,0,0.15))' 
+                  ? 'drop-shadow(0 2px 3px rgba(0,0,0,0.12))' 
                   : isDraggingThis 
-                    ? 'drop-shadow(0 6px 12px rgba(0,0,0,0.22)) scale(1.05)' 
-                    : 'drop-shadow(0 3px 6px rgba(0,0,0,0.14))',
+                    ? 'drop-shadow(0 5px 9px rgba(0,0,0,0.2)) scale(1.04)' 
+                    : 'drop-shadow(0 3px 5px rgba(0,0,0,0.12))',
                 touchAction: 'none'
               }}
             >
@@ -654,7 +653,7 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
       </div>
 
       {/* Título do Monumento */}
-      <h3 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 14px 0', color: 'var(--color-text-dark)', textAlign: 'center' }}>
+      <h3 style={{ fontSize: '1rem', fontWeight: 700, margin: '0 0 10px 0', color: 'var(--color-text-dark)', textAlign: 'center' }}>
         Desafio: **{currentMonument.name}**
       </h3>
 
@@ -663,16 +662,16 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
         <button 
           className="btn btn-outline"
           onClick={initializeMonument}
-          style={{ flex: 1, maxWidth: '170px', padding: '10px 16px', fontSize: '0.85rem' }}
+          style={{ flex: 1, maxWidth: '160px', padding: '9px 12px', fontSize: '0.82rem' }}
         >
-          <RotateCcw size={16} />
+          <RotateCcw size={15} />
           Reiniciar
         </button>
         {activeMonuments.length > 1 && (
           <button 
             className="btn btn-blue"
             onClick={handleNextMonument}
-            style={{ flex: 1, maxWidth: '170px', padding: '10px 16px', fontSize: '0.85rem', backgroundColor: 'var(--color-terracotta)', border: 'none' }}
+            style={{ flex: 1, maxWidth: '160px', padding: '9px 12px', fontSize: '0.82rem', backgroundColor: 'var(--color-terracotta)', border: 'none' }}
           >
             Próximo Desafio
           </button>
@@ -682,28 +681,28 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
       {/* Modal de Vitória */}
       {isWon && (
         <div className="modal-overlay">
-          <div className="victory-modal" style={{ border: '4px solid var(--color-terracotta)' }}>
-            <h3 className="victory-title" style={{ color: 'var(--color-terracotta-dark)' }}>
-              <Sparkles size={24} style={{ color: 'var(--color-terracotta)' }} fill="var(--color-terracotta)" />
+          <div className="victory-modal" style={{ border: '4px solid var(--color-terracotta)', padding: '20px' }}>
+            <h3 className="victory-title" style={{ color: 'var(--color-terracotta-dark)', fontSize: '1.6rem' }}>
+              <Sparkles size={22} style={{ color: 'var(--color-terracotta)' }} fill="var(--color-terracotta)" />
               Montagem Completa!
-              <Sparkles size={24} style={{ color: 'var(--color-terracotta)' }} fill="var(--color-terracotta)" />
+              <Sparkles size={22} style={{ color: 'var(--color-terracotta)' }} fill="var(--color-terracotta)" />
             </h3>
             
             {/* Estrelas */}
-            <div className="victory-stars">
+            <div className="victory-stars" style={{ margin: '10px 0' }}>
               {[1, 2, 3].map((starNum) => {
                 const isLit = starNum <= getVictoryStars();
                 return (
                   <Star 
                     key={starNum} 
                     className={`star-icon ${isLit ? '' : 'empty'}`}
-                    style={{ color: 'var(--color-terracotta)', fill: isLit ? 'var(--color-terracotta)' : 'none' }}
+                    style={{ color: 'var(--color-terracotta)', fill: isLit ? 'var(--color-terracotta)' : 'none', width: '28px', height: '28px' }}
                   />
                 );
               })}
             </div>
 
-            <div className="victory-stats">
+            <div className="victory-stats" style={{ padding: '10px', fontSize: '0.88rem' }}>
               <div className="victory-stat-row">
                 <span>Construção:</span>
                 <span className="victory-stat-val" style={{ color: 'var(--color-terracotta-dark)' }}>
@@ -727,38 +726,38 @@ export const BlocksGame: React.FC<BlocksGameProps> = ({ mode, onBack }) => {
             </div>
 
             {/* Balão de História do Personagem / Lição */}
-            <div className="educational-bubble" style={{ border: '3px solid var(--color-terracotta)', backgroundColor: 'var(--color-sand-light)', marginBottom: '20px', textAlign: 'left' }}>
-              <div className="educational-bubble-icon" style={{ backgroundColor: 'var(--color-terracotta)', color: 'white' }}>
-                <Sparkles size={16} />
+            <div className="educational-bubble" style={{ border: '3px solid var(--color-terracotta)', backgroundColor: 'var(--color-sand-light)', marginBottom: '14px', textAlign: 'left', padding: '10px' }}>
+              <div className="educational-bubble-icon" style={{ backgroundColor: 'var(--color-terracotta)', color: 'white', width: '28px', height: '28px' }}>
+                <Sparkles size={14} />
               </div>
               <div>
-                <h4 style={{ margin: '0 0 2px 0', fontSize: '0.85rem', fontWeight: 700, color: 'var(--color-text-dark)' }}>
+                <h4 style={{ margin: '0 0 2px 0', fontSize: '0.8rem', fontWeight: 700, color: 'var(--color-text-dark)' }}>
                   História da Construção:
                 </h4>
-                <p className="educational-bubble-text" style={{ fontSize: '0.82rem', lineHeight: 1.3 }}>{currentMonument.fact}</p>
+                <p className="educational-bubble-text" style={{ fontSize: '0.78rem', lineHeight: 1.25 }}>{currentMonument.fact}</p>
               </div>
             </div>
 
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
               <button 
                 className="btn" 
                 onClick={handleNextMonument}
-                style={{ width: '100%', backgroundColor: 'var(--color-terracotta)', color: 'white' }}
+                style={{ width: '100%', backgroundColor: 'var(--color-terracotta)', color: 'white', padding: '10px 16px', fontSize: '0.9rem' }}
               >
-                <CheckCircle2 size={18} />
+                <CheckCircle2 size={16} />
                 Próximo Desafio
               </button>
               <button 
                 className="btn btn-outline" 
                 onClick={initializeMonument}
-                style={{ width: '100%' }}
+                style={{ width: '100%', padding: '10px 16px', fontSize: '0.9rem' }}
               >
                 Montar Novamente
               </button>
               <button 
                 className="btn btn-outline" 
                 onClick={onBack}
-                style={{ width: '100%' }}
+                style={{ width: '100%', padding: '10px 16px', fontSize: '0.9rem' }}
               >
                 Menu Inicial
               </button>

@@ -537,8 +537,9 @@ export const WordSearchGame: React.FC<WordSearchGameProps> = ({ mode, onBack }) 
         style={{
           gridTemplateColumns: `repeat(${size}, 1fr)`,
           margin: '0 auto 16px auto',
-          maxWidth: '100%',
-          width: size === 6 ? '300px' : size === 8 ? '360px' : '400px'
+          width: '100%',
+          maxWidth: size === 6 ? '290px' : size === 8 ? '340px' : '370px',
+          boxSizing: 'border-box'
         }}
       >
         {grid.map((row, r) => 
